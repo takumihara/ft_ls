@@ -1,0 +1,4 @@
+ft_ls
+objs/
+libft/*.o
+libft/libft.a
